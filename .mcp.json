@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "bash",
+      "args": [".claude/bin/playwright-mcp.sh"]
+    }
+  }
+}
